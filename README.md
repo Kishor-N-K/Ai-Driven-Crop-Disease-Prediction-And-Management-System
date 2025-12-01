@@ -1,4 +1,4 @@
-## AgriSecure – AI-Driven Crop Disease Prediction & Management System
+##  AI-Driven Crop Disease Prediction & Management System
 
 A comprehensive authentication and role-based access system designed for agricultural platforms. AgriSecure enables farmers, agronomists, and administrators to securely access tools for crop disease prediction, farm management, and system analytics.
 
@@ -200,7 +200,7 @@ src/
 ## 📦 Installation & Setup
 ## Clone the repository
 ```
-git clone https://github.com/yourusername/agrisecure.git
+git clone https://github.com/Kishor-N-K/Ai-Driven-Crop-Disease-Prediction-And-Management-System/
 cd agrisecure
 ```
 
