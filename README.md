@@ -227,16 +227,21 @@ src/
 
 - Fully typed & production-ready structure
 
-📦 Installation & Setup
-# Clone the repository
-git clone https://github.com/kishor-n-k/.git
+## 📦 Installation & Setup
+```
+Clone the repository
+git clone https://github.com/Kishor-N-K/Ai-Driven-Crop-Disease-Prediction-And-Management-System.git/ 
 cd agrisecure
+```
 
 ## Install dependencies
-- npm install
-
+```
+ npm install
+```
 ## Run the dev server
- - npm run dev
+```
+  npm run dev
+```
 
 ## 📄 License
 
